@@ -44,7 +44,8 @@ The site is a fast, responsive single page with light and dark modes. It is buil
 │   └── main.js         # theme toggle, navigation, filters, accordion, contact form
 ├── assets/
 │   └── profile.jpg     # profile photo
-└── ANDE_KARTHIK.pdf    # resume
+├── ANDE_KARTHIK.pdf    # resume
+└── LICENSE             # MIT license (code only)
 ```
 
 ## Run locally
@@ -65,12 +66,11 @@ Then open <http://localhost:5500>.
 - **Add a project:** copy an `<article class="project">` in the Projects section, give it a new unique `id`, and set `data-category` to `fullstack`, `systems`, `ml` or `hardware`; empty categories stay hidden automatically
 - **Contact form:** to receive notes directly, create a form at [formspree.io](https://formspree.io) and put its URL in the form's `data-endpoint` attribute
 
-## Deploy with GitHub Pages
+## License
 
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. The site will be live at `https://<username>.github.io/<repository-name>/` within a minute or two.
+The **code** (HTML, CSS and JavaScript) is released under the [MIT License](LICENSE). You're welcome to use it as a starting point for your own site.
+
+My **personal content** is not covered by the license and may not be reused: the text about me, my photo (`assets/profile.jpg`) and my resume (`ANDE_KARTHIK.pdf`). Please replace them with your own.
 
 ## Contact
 
